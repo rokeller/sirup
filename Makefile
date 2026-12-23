@@ -8,3 +8,12 @@ release:
 .PHONY: image
 image: release
 	docker image build --pull -t rokeller/sirup .
+
+.PHONY: update
+update:
+	go get -u all
+	go mod tidy
+
+.PHONY: test
+test:
+	go test ./...
