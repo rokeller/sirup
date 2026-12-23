@@ -1,6 +1,6 @@
 module github.com/rokeller/sirup
 
-go 1.25
+go 1.27
 
 require (
 	github.com/gorilla/handlers v1.5.2
